@@ -1,6 +1,6 @@
 module github.com/sm-joe/papershift-doc-converter
 
-go 1.27.0
+go 1.27.4
 
 require github.com/pdfcpu/pdfcpu v0.16.4
 
